@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101713" />
+  <meta name="description" content="Seu próximo capítulo em Gramado começa aqui. Descubra passeios, sabores e experiências selecionados." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <title>GRAMADOFLIX — Sua viagem em outra temporada</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Gramadoflix início"><span class="brand-mark">G<span>+</span></span><span>GRAMADO<span class="brand-light">FLIX</span></span></a>
+    <nav class="main-nav" aria-label="Navegação principal"><a class="active" href="#inicio">Início</a><a href="#catalogo">Explorar</a><a href="#colecoes">Coleções</a><a href="#sobre">Como funciona</a></nav>
+    <div class="top-actions"><button class="icon-button" id="searchToggle" aria-label="Buscar">⌕</button><button class="install-button" id="installButton">Instalar app <span>↓</span></button><button class="avatar" aria-label="Perfil">G</button></div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Destaque">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> SEU GUIA DE VIAGEM, EM UM SÓ LUGAR</div>
+        <h1>Gramado é melhor<br />quando você <em>descobre.</em></h1>
+        <p class="hero-copy">Dos clássicos que fazem história aos cantinhos que só quem conhece sabe. Monte uma viagem com a sua cara.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#catalogo"><span>▶</span> Explorar experiências</a><a class="button button-glass" href="#colecoes"><span>＋</span> Ver coleções</a></div>
+        <div class="hero-note"><span>✦</span> Curadoria local para aproveitar cada minuto</div>
+      </div>
+      <div class="hero-caption"><span class="caption-line"></span><span>GRAMADO · SERRA GAÚCHA</span></div>
+      <div class="hero-count"><strong>01</strong><span>/ 03</span></div>
+    </section>
+
+    <section class="welcome-strip" id="colecoes"><div><span class="strip-kicker">A SUA VIAGEM COMEÇA AQUI</span><h2>Escolha seu próximo capítulo.</h2></div><div class="strip-right"><span class="strip-spark">✳</span><p>Um guia completo para viver<br />Gramado no seu ritmo.</p></div></section>
+
+    <section class="catalog" id="catalogo">
+      <div class="catalog-head"><div><div class="section-label">DESCUBRA A SERRA</div><h2>Explore por experiência</h2></div><label class="search-box" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar um lugar..." aria-label="Buscar destinos" /><kbd>/</kbd></label></div>
+      <div class="category-wrap"><div class="category-list" id="categoryList" aria-label="Categorias"></div><button class="category-next" id="categoryNext" aria-label="Ver mais categorias">›</button></div>
+      <div class="row-heading"><div><h3 id="rowTitle">Em alta em Gramado</h3><span class="row-subtitle" id="rowSubtitle">Experiências que merecem entrar no seu roteiro</span></div><button class="text-link" id="clearFilter">Ver todas <span>→</span></button></div>
+      <div class="card-grid" id="cardGrid"></div>
+    </section>
+
+    <section class="promo" id="sobre"><div class="promo-orb"></div><div class="promo-content"><div class="section-label">SEU GUIA, SEM COMPLICAÇÃO</div><h2>Menos tempo procurando.<br /><em>Mais tempo vivendo.</em></h2><p>Salve seus favoritos, encontre tudo por categoria e leve o roteiro no bolso. Gramado do seu jeito, em qualquer tela.</p><a href="#catalogo" class="button button-primary">Começar a explorar <span>→</span></a></div><div class="promo-stats"><div><strong>01</strong><span>guia completo</span></div><div><strong>14</strong><span>categorias para explorar</span></div><div><strong>∞</strong><span>memórias para criar</span></div></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">G<span>+</span></span><span>GRAMADO<span class="brand-light">FLIX</span></span></a><span>Feito para viver a Serra com mais encanto.</span><span class="footer-right">© 2026 Gramadoflix</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><article class="detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Fechar">×</button><div id="modalContent"></div></article></div>
+  <script src="cards-imported.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
