@@ -40,8 +40,8 @@
     <section class="catalog" id="catalogo">
       <div class="catalog-head"><div><div class="section-label">DESCUBRA A SERRA</div><h2>Explore por experiência</h2></div><label class="search-box" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar um lugar..." aria-label="Buscar destinos" /><kbd>/</kbd></label></div>
       <div class="category-wrap"><div class="category-list" id="categoryList" aria-label="Categorias"></div><button class="category-next" id="categoryNext" aria-label="Ver mais categorias">›</button></div>
-      <div class="row-heading"><div><h3 id="rowTitle">Em alta em Gramado</h3><span class="row-subtitle" id="rowSubtitle">Experiências que merecem entrar no seu roteiro</span></div><button class="text-link" id="clearFilter">Ver todas <span>→</span></button></div>
-      <div class="card-grid" id="cardGrid"></div>
+      <div class="row-heading"><div><h3 id="rowTitle">Catálogo Gramadoflix</h3><span class="row-subtitle" id="rowSubtitle">Cada categoria, um novo jeito de viver a Serra</span></div><button class="text-link" id="clearFilter">Limpar filtros <span>↺</span></button></div>
+      <div class="category-rows" id="cardGrid"></div>
     </section>
 
     <section class="promo" id="sobre"><div class="promo-orb"></div><div class="promo-content"><div class="section-label">SEU GUIA, SEM COMPLICAÇÃO</div><h2>Menos tempo procurando.<br /><em>Mais tempo vivendo.</em></h2><p>Salve seus favoritos, encontre tudo por categoria e leve o roteiro no bolso. Gramado do seu jeito, em qualquer tela.</p><a href="#catalogo" class="button button-primary">Começar a explorar <span>→</span></a></div><div class="promo-stats"><div><strong>01</strong><span>guia completo</span></div><div><strong>14</strong><span>categorias para explorar</span></div><div><strong>∞</strong><span>memórias para criar</span></div></div></section>
@@ -49,6 +49,7 @@
   <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">G<span>+</span></span><span>GRAMADO<span class="brand-light">FLIX</span></span></a><span>Feito para viver a Serra com mais encanto.</span><span class="footer-right">© 2026 Gramadoflix</span></footer>
   <div class="toast" id="toast" role="status"></div>
   <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><article class="detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Fechar">×</button><div id="modalContent"></div></article></div>
+  <div class="link-viewer-backdrop" id="linkViewer" aria-hidden="true"><section class="link-viewer" role="dialog" aria-modal="true" aria-labelledby="linkViewerTitle"><header class="link-viewer-head"><div><span class="section-label">ABRINDO SEM SAIR DO GRAMADOFLIX</span><h2 id="linkViewerTitle">Conteúdo externo</h2></div><button class="modal-close" id="linkViewerClose" aria-label="Fechar">×</button></header><iframe id="linkFrame" title="Conteúdo externo" referrerpolicy="no-referrer" allow="fullscreen; autoplay; encrypted-media; picture-in-picture"></iframe><footer class="link-viewer-foot"><span id="linkViewerHint">Se o site bloquear a visualização, abra em uma nova guia.</span><a id="openExternal" href="#" target="_blank" rel="noopener noreferrer">Abrir fora do app ↗</a></footer></section></div>
   <script src="cards-imported.js"></script>
   <script src="app.js"></script>
 </body>
